@@ -47,16 +47,6 @@ I like moving between **Figma and code** — turning ideas into polished, functi
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iwmvictor&theme=gotham" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=iwmvictor&show_icons=true&theme=gotham&hide_border=true&count_private=true" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iwmvictor&layout=compact&theme=gotham&hide_border=true&langs_count=8" />
-
----
-
-## 🔥 Contribution Streak
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=iwmvictor&theme=gotham&hide_border=true" />
-
 ---
 
 ## 💻 Languages
